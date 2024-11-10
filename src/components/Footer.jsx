@@ -4,32 +4,16 @@ const Footer = () => {
 
     const footerListData = [
         {
-            "title": "About Us",
-            "url": "/about-us"
+            "title": "Real Estate",
+            "url": "/real-estate"
         },
         {
-            "title": "Vision & Mission",
-            "url": "/vision-mission"
+            "title": "Consultancy",
+            "url": "/consultancy"
         },
         {
-            "title": "Why Choose Us",
-            "url": "/why-choose-us"
-        },
-        {
-            "title": "Practice Areas & Services",
-            "url": "/practice-areas-services"
-        },
-        {
-            "title": "Company Values",
-            "url": "/company-values"
-        },
-        {
-            "title": "Our Team",
-            "url": "/our-team"
-        },
-        {
-            "title": "Contact",
-            "url": "/contact"
+            "title": "Legal",
+            "url": "/legal"
         }
     ];
 
@@ -51,7 +35,7 @@ const Footer = () => {
                         <h1 className='text-3xl font-bold'>
                             Quick Links
                         </h1>
-                        <div className='mt-8 grid grid-cols-2 gap-4'>
+                        <div className='mt-8 grid grid-cols-1 gap-4'>
                             {footerListData.map((data, i) =>
                                 <a href={data.url} key={i} className='font-medium text-base'>
                                     {data.title}

@@ -19,32 +19,16 @@ const NavbarComponent = () => {
 
     const navListData = [
         {
-            "title": "About Us",
-            "url": "/about-us"
+            "title": "Real Estate",
+            "url": "/real-estate"
         },
         {
-            "title": "Vision & Mission",
-            "url": "/vision-mission"
+            "title": "Consultancy",
+            "url": "/consultancy"
         },
         {
-            "title": "Why Choose Us",
-            "url": "/why-choose-us"
-        },
-        {
-            "title": "Practice Areas & Services",
-            "url": "/practice-areas-services"
-        },
-        {
-            "title": "Company Values",
-            "url": "/company-values"
-        },
-        {
-            "title": "Our Team",
-            "url": "/our-team"
-        },
-        {
-            "title": "Contact",
-            "url": "/contact"
+            "title": "Legal",
+            "url": "/legal"
         }
     ];
 
