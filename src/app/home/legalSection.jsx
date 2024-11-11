@@ -8,7 +8,7 @@ const LegalSection = () => {
         { title: "Land Acquisition", detail: "Expertise in the process of acquiring land and navigating the complex process" }
     ]
     return (
-        <section className='relative'>
+        <section className='relative bg-secondary/40'>
             <div className='relative py-24 max-w-screen-2xl mx-auto px-4'>
                 <h1 className='text-3xl font-bold text-primary'>
                     Secure Your Investment with Expert Legal Counsel
@@ -18,7 +18,7 @@ const LegalSection = () => {
                     <p className='text-primary w-3/5'>Investing in Bali real estate involves important legal considerations. Djineng Heritages provides expert legal counsel to safeguard your investment. Our services include:</p>
                         
                         </div>
-                    <div className='mt-8 grid grid-cols-4 gap-8'>
+                    <div className='mt-8 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8'>
                         {dataLegal.map((data, i) =>
                             <div className='flex flex-col justify-start' key={i}>
                                 <div className='flex items-center'>
