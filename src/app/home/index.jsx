@@ -1,7 +1,7 @@
 import React from 'react'
 import HeroSection from './heroSection'
 import WhyChooseUsSection from './whyChooseUsSection'
-import SellingPropertySection from './sellingPropertySection'
+import ListingSection from './listingSection'
 import LegalSection from './legalSection'
 
 const HomeIndex = () => {
@@ -9,7 +9,7 @@ const HomeIndex = () => {
     <main className='overflow-x-hidden relative'>
         <HeroSection />
         <WhyChooseUsSection />
-        <SellingPropertySection />
+        <ListingSection />
         <LegalSection />
     </main>
   )

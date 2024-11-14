@@ -20,7 +20,7 @@ const NavbarComponent = () => {
     const navListData = [
         {
             "title": "Real Estate",
-            "url": "/real-estate"
+            "url": "/"
         },
         {
             "title": "Consultancy",

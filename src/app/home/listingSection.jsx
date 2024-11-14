@@ -1,6 +1,6 @@
 import React from 'react'
 
-const SellingPropertySection = () => {
+const ListingSection = () => {
     return (
         <section className='relative'>
             <div className='absolute inset-0 bg-cover bg-top bg-no-repeat'
@@ -11,7 +11,7 @@ const SellingPropertySection = () => {
             <div className='relative py-24 max-w-screen-2xl mx-auto px-4'>
                 <div className='py-24'>
                     <h1 className='text-3xl font-bold text-white'>
-                        Maximize Your Return with Djineng Heritages
+                        Land Listings and Villa/Home Listings
                     </h1>
                     <div className='mt-8 flex'>
                         <div className='w-1/2 text-white'>
@@ -24,4 +24,4 @@ const SellingPropertySection = () => {
     )
 }
 
-export default SellingPropertySection
+export default ListingSection
