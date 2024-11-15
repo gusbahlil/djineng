@@ -47,7 +47,7 @@ const Footer = () => {
                     <div className=''>
                         <h1 className='text-3xl font-bold'>Djineng Heritages</h1>
                         <div className='mt-8'>Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptates quae similique beatae adipisci sapiente porro sint!</div>
-                        <div className='mt-8 inline-grid grid-cols-4 gap-4'>
+                        <div className='mt-8 inline-grid grid-cols-4 gap-3 lg:gap-4'>
                             {socialMediaData.map((data, i) =>
                                 <button className='bg-fourth w-10 h-10 flex items-center justify-center' key={i}>
                                     {data.icon}
@@ -104,10 +104,10 @@ const Footer = () => {
                 </div>
                 <div className='bg-fourth w-full h-[1px]'></div>
                 <div className='py-8 flex flex-col-reverse lg:flex-row items-center justify-between text-white gap-4'>
-                    <div className=''>
-                        <h1 className=''>Copyright &copy; <span className='text-secondary font-semibold'>Djineng Heritages</span> All Rights Reserved</h1>
+                    <div className='flex items-center justify-center'>
+                        <h1 className='text-center'>Copyright &copy; <a href='/' className='text-secondary font-semibold'>Djineng Heritages</a> All Rights Reserved</h1>
                     </div>
-                    <div className='flex items-center space-x-4'>
+                    <div className='flex items-center space-x-2 lg:space-x-4'>
                         <span className=''>Privacy Policy</span>
                         <span className='bg-secondary w-[6px] h-[6px] rounded-full lg:block hidden'></span>
                         <span className=''>Terms of Service</span>
