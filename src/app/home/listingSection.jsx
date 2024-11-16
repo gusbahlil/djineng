@@ -45,7 +45,7 @@ const ListingSection = () => {
                         Land Listings and Villa/Home Listings
                     </h1>
                     <div className='mt-8 flex'>
-                        <div className='w-1/2 text-white'>
+                        <div className='lg:w-1/2 text-white'>
                             Discover your dream property with ease. Our comprehensive listings of land and villas/homes provide all the details you need to make an informed decision.
                         </div>
                     </div>

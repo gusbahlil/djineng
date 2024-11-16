@@ -5,6 +5,7 @@ import HomeIndex from './app/home';
 import NavbarComponent from './components/Navbar';
 import Footer from './components/Footer';
 import LegalIndex from './app/legal';
+import ConsultancyIndex from './app/consultancy';
 
 function App() {
 
@@ -15,6 +16,7 @@ function App() {
         <BrowserRouter>
           <Routes>
             <Route path="/" element={<HomeIndex />} />
+            <Route path="/consultancy" element={<ConsultancyIndex />} />
             <Route path="/legal" element={<LegalIndex />} />
           </Routes>
         </BrowserRouter>

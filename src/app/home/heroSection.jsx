@@ -19,7 +19,7 @@ const HeroSection = () => {
           <div className='mt-8 flex'>
             <span className='lg:w-1/2 text-xl font-medium text-gray-200'>Bali Homes Made Simple: Your partner for seamless real estate transactions and legal peace of mind.</span>
           </div>
-          <div className='mt-4'>
+          <div className='mt-8 lg:mt-4'>
             <div className='py-2 px-4 rounded-xl bg-black bg-opacity-60 items-center inline-flex'>
               <div className='flex items-center space-x-0.5'>
                 {Array.from({ length: 5}).map((_, i) => <svg xmlns="http://www.w3.org/2000/svg" key={i} width="20" height="20" viewBox="0 0 24 24"><path fill="#F6C800" fill-opacity="0" d="M12 3l2.35 5.76l6.21 0.46l-4.76 4.02l1.49 6.04l-5.29 -3.28l-5.29 3.28l1.49 -6.04l-4.76 -4.02l6.21 -0.46Z"><animate fill="freeze" attributeName="fill-opacity" begin="0.5s" dur="0.5s" values="0;1"/></path><path fill="none" stroke="#F6C800" stroke-dasharray="36" stroke-dashoffset="36" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 3l-2.35 5.76l-6.21 0.46l4.76 4.02l-1.49 6.04l5.29 -3.28M12 3l2.35 5.76l6.21 0.46l-4.76 4.02l1.49 6.04l-5.29 -3.28"><animate fill="freeze" attributeName="stroke-dashoffset" dur="0.5s" values="36;0"/></path></svg>)}

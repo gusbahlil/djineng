@@ -36,7 +36,7 @@ const LegalSection = () => {
                     </div>
                 </div>
                 <div className='mt-8 flex'>
-                    <p className='text-primary w-3/5'>
+                    <p className='text-primary lg:w-3/5'>
                         Our experienced legal team provides clear and concise advice, guiding you through every step of the legal process, protecting your interests, and minimizing potential risks.
                     </p>
                 </div>
