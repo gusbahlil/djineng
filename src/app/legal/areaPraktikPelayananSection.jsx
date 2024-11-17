@@ -6,7 +6,7 @@ const AreaPraktikPelayananSection = () => {
         "Koorporasi & Komersil",
         "Hak Kekayaan Intelektual",
         "Narkotika",
-        "Koropsi",
+        "Korupsi",
         "Kelautan",
         "Pertambangan",
         "Real Estate",

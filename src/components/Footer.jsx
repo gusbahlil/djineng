@@ -49,7 +49,7 @@ const Footer = () => {
                         <div className='mt-8'>Lorem ipsum dolor sit amet consectetur adipisicing elit. Voluptates quae similique beatae adipisci sapiente porro sint!</div>
                         <div className='mt-8 inline-grid grid-cols-4 gap-3 lg:gap-4'>
                             {socialMediaData.map((data, i) =>
-                                <button className='bg-fourth w-10 h-10 flex items-center justify-center' key={i}>
+                                <button className='bg-fourth w-10 h-10 min-w-10 min-h-10 flex items-center justify-center' key={i}>
                                     {data.icon}
                                 </button>
                             )}
@@ -67,36 +67,45 @@ const Footer = () => {
                             )}
                         </div>
                     </div>
-                    <div className=''>
+                    <div className='lg:-ml-28'>
                         <h1 className='text-3xl font-bold'>
                             Contact
                         </h1>
-                        <div className='mt-8 grid grid-cols-1 gap-2'>
+                        <div className='mt-8 grid grid-cols-1 gap-4'>
                             <div className='flex items-center space-x-4'>
-                                <div className='bg-secondary w-10 h-10 flex items-center justify-center'>
+                                <div className='bg-secondary w-10 h-10 min-w-10 min-h-10 flex items-center justify-center'>
                                     <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 16 16"><path fill="none" stroke="#262629" stroke-linecap="round" stroke-linejoin="round" stroke-width="1.5" d="M1.75 1.75c0 8.5 4 12.5 12.5 12.5v-4l-3.5-1l-1 1.5c-2 0-4.5-2.5-4.5-4.5l1.5-1l-1-3.5zm8 0c2.5 0 4.5 2 4.5 4.5m-4.5-2c1 0 2 1 2 2" /></svg>
                                 </div>
                                 <div className='flex flex-col'>
-                                    <span className=''>+62 812 4567 8901</span>
-                                    <span className=''>+62 812 4567 8901</span>
+                                    <span className=''>+62 812 3441 0008</span>
+                                    <span className=''>+62 812 3441 0008</span>
                                 </div>
                             </div>
                             <div className='flex items-center space-x-4'>
-                                <div className='bg-secondary w-10 h-10 flex items-center justify-center'>
+                                <div className='bg-secondary w-10 h-10 min-w-10 min-h-10 flex items-center justify-center'>
                                     <svg xmlns="http://www.w3.org/2000/svg" width="26" height="26" viewBox="0 0 24 24"><g fill="none" stroke="#262629" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><rect width="20" height="16" x="2" y="4" rx="2" /><path d="m22 7l-8.97 5.7a1.94 1.94 0 0 1-2.06 0L2 7" /></g></svg>
                                 </div>
                                 <div className='flex flex-col'>
-                                    <span className=''>info@example.com</span>
-                                    <span className=''>info@example.com</span>
+                                    <span className=''>87rekonfulawfirm@gmail.com</span>
+                                    <span className=''>jinengputrisedana111@gmail.com</span>
                                 </div>
                             </div>
                             <div className='flex items-center space-x-4'>
-                                <div className='bg-secondary w-10 h-10 flex items-center justify-center'>
+                                <div className='bg-secondary w-10 h-10 min-w-10 min-h-10 flex items-center justify-center'>
                                     <svg xmlns="http://www.w3.org/2000/svg" width="26" height="26" viewBox="0 0 24 24"><g fill="none" stroke="#262629" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path d="M14.916 11.707A3 3 0 1 0 12 14" /><path d="M11.991 21.485a2 2 0 0 1-1.404-.585l-4.244-4.243a8 8 0 1 1 13.651-5.351" /><path d="M15 18a3 3 0 1 0 6 0a3 3 0 1 0-6 0m5.2 2.2L22 22" /></g></svg>
                                 </div>
                                 <div className='flex flex-col'>
-                                    <span className=''>Bali, Indonesias</span>
-                                    <span className=''>Bali, Indonesias</span>
+                                    <span className=''>Kantor Pusat</span>
+                                    <span className=''>Jl. Darmawangsa Raya, Jakarta Selatan, 12160, Jakarta</span>
+                                </div>
+                            </div>
+                            <div className='flex items-center space-x-4'>
+                                <div className='bg-secondary w-10 h-10 min-w-10 min-h-10 flex items-center justify-center'>
+                                    <svg xmlns="http://www.w3.org/2000/svg" width="26" height="26" viewBox="0 0 24 24"><g fill="none" stroke="#262629" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path d="M14.916 11.707A3 3 0 1 0 12 14" /><path d="M11.991 21.485a2 2 0 0 1-1.404-.585l-4.244-4.243a8 8 0 1 1 13.651-5.351" /><path d="M15 18a3 3 0 1 0 6 0a3 3 0 1 0-6 0m5.2 2.2L22 22" /></g></svg>
+                                </div>
+                                <div className='flex flex-col'>
+                                    <span className=''>Kantor Cabang</span>
+                                    <span className=''>Jl. Raya Pengosekan, Ubud, Gianyar, Bali (Cabang)</span>
                                 </div>
                             </div>
                         </div>

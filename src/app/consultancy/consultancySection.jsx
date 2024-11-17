@@ -36,15 +36,15 @@ const ConsultancySection = () => {
   return (
     <section className='relative bg-primary-dark'>
       <div className='py-24 relative mx-auto max-w-screen-2xl px-4'>
-        <div className='flex items-start justify-between'>
-          <div className='w-3/5'>
+        <div className='flex flex-col lg:flex-row items-start justify-between gap-2'>
+          <div className='lg:w-3/5'>
             <h1 className='text-4xl text-gray-200 font-bold'>Our Bespoke Consultancy Services</h1>
           </div>
-          <div className='w-2/5'>
+          <div className='lg:w-2/5'>
             <p className='text-gray-300'>We understand that navigating the Bali real estate market can be complex. That's why we offer comprehensive consultancy services designed to empower you with the knowledge and support you need to achieve your property goals, whether you're buying, selling, or investing.</p>
           </div>
         </div>
-        <div className='mt-16 grid grid-cols-3 gap-8'>
+        <div className='mt-16 grid grid-cols-1 lg:grid-cols-3 gap-8'>
           {dataService.slice(0, 3).map((data, i) => 
             <div className='bg-primary p-8' key={i}>
               <div className='w-12 h-12 bg-black'></div>
@@ -55,7 +55,7 @@ const ConsultancySection = () => {
             </div>
           )}
         </div>
-        <div className='mt-16 grid grid-cols-3 gap-8'>
+        <div className='mt-16 grid grid-cols-1 lg:grid-cols-3 gap-8'>
           {dataService.slice(3, 6).map((data, i) => 
             <div className='bg-primary p-8' key={i}>
               <div className='w-12 h-12 bg-black'></div>
