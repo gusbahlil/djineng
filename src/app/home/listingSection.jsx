@@ -82,10 +82,10 @@ const ListingSection = () => {
                                                     <span className='text-xs text-secondary font-semibold'>{data.type}</span>
                                                 </div>
                                                 <div className='mt-4'>
-                                                    <h1 className='text-3xl font-medium text-secondary tracking-wide'>{data.title}</h1>
+                                                    <h1 className='text-2xl lg:text-3xl font-medium text-secondary tracking-wide'>{data.title}</h1>
                                                 </div>
                                                 <div className='mt-4'>
-                                                    <p className='text-gray-300 text-left'>{data.description}</p>
+                                                    <p className='text-gray-300 text-left lg:text-base text-sm'>{data.description}</p>
                                                 </div>
                                             </div>
                                         </div>

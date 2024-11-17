@@ -9,16 +9,16 @@ const WhyChooseUsSection = () => {
                 style={{ backgroundImage: `url('/assets/images/bg-why-choose-us.jpg')` }}
                 ></div>
             </div>
-            <div className='relative py-24  max-w-screen-2xl mx-auto'>
-                <div className='bg-secondary py-24 px-4 sm:px-8 md:px-16 inline-block'>
-                    <h1 className='text-4xl font-semibold text-primary'>Why Choose Djineng Heritages</h1>
-                    <div className='mt-8'>Lorem ipsum dolor sit amet consectetur adipisicing elit. Fuga, eaque dolores. Deserunt, labore repellendus. Cumque, atque.</div>
+            <div className='relative py-24  max-w-screen-2xl mx-auto flex'>
+                <div className='bg-secondary py-24 px-4 sm:px-8 md:px-16 lg:w-4/5'>
+                    <h1 className='text-4xl font-semibold text-primary'>Why Choose Rekonfu 87 Law Firm</h1>
+                    <div className='mt-8'>Rekonfu 87 Law Firm hadir untuk memberikan dukungan hukum yang dapat diandalkan, dengan pendekatan yang jujur dan penuh perhatian. Kami memahami kebutuhan Anda dan berkomitmen untuk selalu memberikan layanan terbaik dengan cara yang transparan dan profesional</div>
                     <div className='mt-8'>
                         <ul className='grid-cols-1 sm:grid-cols-2 gap-y-8 gap-x-24 inline-grid list-disc list-inside'>
-                            <li>Lorem, ipsum dolor.</li>
-                            <li>Lorem, ipsum dolor.</li>
-                            <li>Lorem, ipsum dolor.</li>
-                            <li>Lorem, ipsum dolor.</li>
+                            <li>Biaya Terjangkau</li>
+                            <li>Membantu Dengan Hati </li>
+                            <li>Profesional dan baik Berkualitas</li>
+                            <li>Berpengalaman</li>
                         </ul>
                     </div>
                     <div className='mt-8'>

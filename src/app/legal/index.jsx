@@ -13,9 +13,9 @@ const LegalIndex = () => {
         <HeroSection />
         <StatisticSection />
         <AboutUsSection />
+        <NilaiPerusahaanSection />
         <WhyChooseUsSection />
         <AreaPraktikPelayananSection />
-        <NilaiPerusahaanSection />
         <MeetOurTeamSection />
     </main>
   )
