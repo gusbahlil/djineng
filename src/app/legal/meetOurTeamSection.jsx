@@ -54,8 +54,8 @@ const MeetOurTeamSection = () => {
                     >
                         {dataTeam.map((data, i) =>
                             <SwiperSlide className='mb-16' key={i}>
-                                <div className='aspect-square border-[1.5px] border-secondary w-full h-full p-8'>
-                                    <div className='bg-cover bg-no-repeat w-full h-full'
+                                <div className='border-[1.5px] border-secondary w-full h-full p-4'>
+                                    <div className='bg-cover bg-no-repeat aspect-square'
                                         style={{ backgroundImage: `url(${data.imageUrl})` }}
                                     >
 

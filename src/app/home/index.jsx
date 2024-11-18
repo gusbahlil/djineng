@@ -8,7 +8,7 @@ const HomeIndex = () => {
   return (
     <main className='overflow-x-hidden relative'>
         <HeroSection />
-        <WhyChooseUsSection />
+        {/* <WhyChooseUsSection /> */}
         <ListingSection />
         <LegalSection />
     </main>

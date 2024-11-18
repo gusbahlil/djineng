@@ -10,12 +10,12 @@ const LegalSection = () => {
     return (
         <section className='relative bg-secondary/40'>
             <div className='relative py-24 max-w-screen-2xl mx-auto px-4'>
-                <h1 className='text-3xl font-bold text-primary'>
+                <h1 className='text-2xl lg:text-3xl font-bold text-primary'>
                     Secure Your Investment with Expert Legal Counsel
                 </h1>
                 <div className='mt-8'>
                     <div className='flex'>
-                    <p className='text-primary w-3/5'>Investing in Bali real estate involves important legal considerations. Djineng Heritages provides expert legal counsel to safeguard your investment. Our services include:</p>
+                    <p className='text-primary lg:w-3/5'>Investing in Bali real estate involves important legal considerations. Djineng Heritages provides expert legal counsel to safeguard your investment. Our services include:</p>
                         
                         </div>
                     <div className='mt-8 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8'>

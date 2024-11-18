@@ -42,7 +42,7 @@ const NavbarComponent = () => {
                     className="flex items-center gap-x-2 p-1 font-medium"
                     key={i}
                 >
-                    <a href={data.url} className="flex items-center text-white">
+                    <a href={data.url} className="flex items-center text-white font-semibold">
                         {data.title}
                     </a>
                 </Typography>
@@ -58,7 +58,7 @@ const NavbarComponent = () => {
                     href="/"
                     className="mr-4 cursor-pointer py-1.5 font-medium text-white"
                 >
-                    Djineng Logo
+                    <img src="/assets/images/logo.png" alt="logo" className="h-8" />
                 </Typography>
                 <div className="hidden lg:block">{navList}</div>
                 <IconButton
