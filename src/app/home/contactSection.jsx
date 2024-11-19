@@ -2,7 +2,7 @@ import React from 'react'
 
 const ContactSection = () => {
     return (
-        <section className='relative bg-[#41c69e]'>
+        <section className='relative bg-[#41c69e] '>
             <div className='relative py-16 mx-auto max-w-screen-2xl px-4 flex items-start lg:items-center justify-between gap-4 lg:flex-row flex-col'>
                 <div className=''>
                     <div className=''>
