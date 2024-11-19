@@ -8,7 +8,7 @@ const LegalSection = () => {
         { title: "Land Acquisition", detail: "Expertise in the process of acquiring land and navigating the complex process" }
     ]
     return (
-        <section className='relative bg-secondary/40'>
+        <section className='relative bg-secondary/10'>
             <div className='relative py-24 max-w-screen-2xl mx-auto px-4'>
                 <h1 className='text-2xl lg:text-3xl font-bold text-primary'>
                     Secure Your Investment with Expert Legal Counsel

@@ -5,13 +5,12 @@ import { Swiper, SwiperSlide } from 'swiper/react';
 
 // Import Swiper styles
 import 'swiper/css';
-import 'swiper/css/pagination';
 import 'swiper/css/navigation';
 
 import './styles.css';
 
 // import required modules
-import { Autoplay, Pagination, Navigation } from 'swiper/modules';
+import { Autoplay, Navigation } from 'swiper/modules';
 
 const HeroSection = () => {
   const dataBgHero = [
@@ -30,11 +29,9 @@ const HeroSection = () => {
             delay: 2500,
             disableOnInteraction: false,
           }}
-          pagination={{
-            clickable: false,
-          }}
-          modules={[Autoplay, Pagination, Navigation]}
+          modules={[Autoplay, Navigation]}
           className="mySwiper"
+          loop={true}
         >
           {dataBgHero.map((item, i) =>
             <SwiperSlide key={i}>
@@ -55,7 +52,7 @@ const HeroSection = () => {
             <h1 className='lg:w-1/2 text-4xl lg:text-6xl font-bold text-gray-200 leading-tight'>Discover Your Dream Bali Real Estate</h1>
           </div>
           <div className='mt-8 flex'>
-            <span className='lg:w-1/2 text-xl font-medium text-gray-200'>Bali Homes Made Simple: Your partner for seamless real estate transactions and legal peace of mind.</span>
+            <span className='lg:w-1/2 text-xl font-normal text-gray-200'>Bali Homes Made Simple: Your partner for seamless real estate transactions and legal peace of mind.</span>
           </div>
           <div className='mt-8 lg:mt-4'>
             <div className='py-2 px-4 rounded-xl bg-black bg-opacity-60 items-center inline-flex'>
