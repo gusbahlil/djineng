@@ -35,7 +35,7 @@ const LookingForSection = () => {
                     </div>
                     <div className='grid grid-cols-1 gap-4'>
                         {data.map((data, i) =>
-                            <div className='pl-4 pr-16 py-4 bg-secondary/20 flex items-center justify-center' key={i}>
+                            <div className='pl-4 pr-8 sm:pr-16 py-4 bg-secondary/20 flex items-center justify-center' key={i}>
                                 <i className='mr-6'>
                                     {data.icon}
                                 </i>

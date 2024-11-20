@@ -38,11 +38,11 @@ const ListingSection = () => {
                     </h1>
                 </div>
                 <div className='mt-8 flex items-center justify-center'>
-                    <div className='lg:w-1/2 text-primray text-center'>
+                    <div className='lg:w-1/2 text-primray text-left sm:text-center sm:text-base text-sm'>
                         Discover your dream property with ease. Our comprehensive listings of land and villas/homes provide all the details you need to make an informed decision.
                     </div>
                 </div>
-                <div className='mt-16 text-primary grid grid-cols-1 lg:grid-cols-3 gap-8'>
+                <div className='mt-8 sm:mt-16 text-primary grid grid-cols-1 lg:grid-cols-3 gap-8'>
                     {data.map((data, i) =>
                         <div className='w-full rounded-md p-2 overflow-hidden' key={i}>
                             <div className='shadow-lg drop-shadow-md rounded-md overflow-hidden'>
@@ -87,39 +87,41 @@ const ListingSection = () => {
                                     </div>
                                     <div className='absolute inset-0 bg-black opacity-20 z-0'></div>
                                 </div>
-                                <div className='relative bg-[#f8eddc]/60 z-10'>
-                                    <div className='relative px-4 py-4'>
-                                        <div className='relative flex items-center justify-between w-full z-10'>
-                                            <div className=''>
-                                                <h1 className='text-base lg:text-lg font-semibold text-fourth tracking-wide'>{data.title}</h1>
+                                <a href='/property/villa-lodundhu-1266712'>
+                                    <div className='relative bg-[#f8eddc]/60 z-10'>
+                                        <div className='relative px-4 py-4'>
+                                            <div className='relative flex items-center justify-between w-full z-10'>
+                                                <div className=''>
+                                                    <h1 className='text-base lg:text-lg font-semibold text-fourth tracking-wide'>{data.title}</h1>
+                                                </div>
+                                                <div className=''>
+                                                    <span className='text-base lg:text-lg font-bold text-fourth'>IDR 700,000,000</span>
+                                                </div>
                                             </div>
-                                            <div className=''>
-                                                <span className='text-base lg:text-lg font-bold text-fourth'>IDR 700,000,000</span>
+                                            <div className='mt-2 flex items-start justify-start'>
+                                                <span className='text-primary-dark text-sm'>Parking Car, Garden, Swimming Pool</span>
                                             </div>
                                         </div>
-                                        <div className='mt-2 flex items-start justify-start'>
-                                            <span className='text-primary-dark text-sm'>Parking Car, Garden, Swimming Pool</span>
+                                        <div className='relative px-4 py-4 border-t border-t-gray-300'>
+                                            <div className='flex items-center justify-between w-full'>
+                                                <div className='flex items-center justify-center'>
+                                                    <i className='mr-2'>
+                                                        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"><g fill="none" stroke="#85827d" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0" /><circle cx="12" cy="10" r="3" /></g></svg>
+                                                    </i>
+                                                    <span className='text-gray-700 text-sm'>Bali, Indonesia</span>
+                                                </div>
+                                                <div className=''>
+                                                    <button className='px-4 rounded-full py-1 bg-fourth text-gray-200 font-medium text-sm'>View</button>
+                                                </div>
+                                            </div>
                                         </div>
                                     </div>
-                                    <div className='relative px-4 py-4 border-t border-t-gray-300'>
-                                        <div className='flex items-center justify-between w-full'>
-                                            <div className='flex items-center justify-center'>
-                                                <i className='mr-2'>
-                                                    <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"><g fill="none" stroke="#85827d" stroke-linecap="round" stroke-linejoin="round" stroke-width="2"><path d="M20 10c0 4.993-5.539 10.193-7.399 11.799a1 1 0 0 1-1.202 0C9.539 20.193 4 14.993 4 10a8 8 0 0 1 16 0" /><circle cx="12" cy="10" r="3" /></g></svg>
-                                                </i>
-                                                <span className='text-gray-700 text-sm'>Bali, Indonesia</span>
-                                            </div>
-                                            <div className=''>
-                                                <button className='px-4 rounded-full py-1 bg-fourth text-gray-200 font-medium text-sm'>View</button>
-                                            </div>
-                                        </div>
-                                    </div>
-                                </div>
+                                </a>
                             </div>
                         </div>
                     )}
                 </div>
-                <div className='mt-10 lg:mt-16 flex items-center justify-center'>
+                <div className='mt-8 sm:mt-10 lg:mt-16 flex items-center justify-center'>
                     <button className='px-10 py-4 text-secondary bg-primary font-semibold'>Explore More</button>
                 </div>
             </div>
