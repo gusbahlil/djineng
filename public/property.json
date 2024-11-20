@@ -1,10 +1,10 @@
 [
     {
         "slug": "villa-lodundhu-1266712",
-        "tag": ["featured"],
+        "tags": ["featured"],
         "category": "Villa",
         "title": "Villa Lodundhu",
-        "shortDescription": "Parking Car, Garden, Swimming Pool",
+        "shortDescription": "the spacious  bed room offers  with large sliding glass door a long with small corner desck so you enjoy replayin your emails while on vacation .",
         "description": "a brand new 2 bed room villa minimalist Balinese style nested in the hart of the village of Lodundhu seronded bby newly built villas with a fairly  large acess road for the privet resident only wich assures the security of the area exceptionally standing out with its unique open air  sun set bar wich will defenetly inpress your gest and leave them with a very unique review",
         "imagesUrl": "/assets/images/villa-lodundhu.jpeg",
         "price": 700000000,
@@ -13,16 +13,28 @@
         "villa": {
             "bedroom": 2,
             "bathroom": 3,
-            "square": 140
+            "size": 140,
+            "kitchen": 1,
+            "swimming_pool": true,
+            "view": "rice field",
+            "street": "3 meters",
+            "parking_car": 1,
+            "parking_motor": 2,
+            "garden": true,
+            "storedge": true,
+            "show": true,
+            "bathub": false
         },
-        "location": "Bali, Indonesia"
+        "location": "Bali, Indonesia",
+        "address": "Bali, Indonesia",
+        "google_map": "https://maps.google.com"
     },
     {
         "slug": "villa-lodundhu-1266712",
-        "tag": ["featured"],
+        "tags": ["featured"],
         "category": "Villa",
         "title": "Villa Lodundhu",
-        "shortDescription": "Parking Car, Garden, Swimming Pool",
+        "shortDescription": "the spacious  bed room offers  with large sliding glass door a long with small corner desck so you enjoy replayin your emails while on vacation .",
         "description": "a brand new 2 bed room villa minimalist Balinese style nested in the hart of the village of Lodundhu seronded bby newly built villas with a fairly  large acess road for the privet resident only wich assures the security of the area exceptionally standing out with its unique open air  sun set bar wich will defenetly inpress your gest and leave them with a very unique review",
         "imagesUrl": "/assets/images/villa-lodundhu.jpeg",
         "price": 700000000,
@@ -31,16 +43,28 @@
         "villa": {
             "bedroom": 2,
             "bathroom": 3,
-            "square": 140
+            "size": 140,
+            "kitchen": 1,
+            "swimming_pool": true,
+            "view": "rice field",
+            "street": "3 meters",
+            "parking_car": 1,
+            "parking_motor": 2,
+            "garden": true,
+            "storedge": true,
+            "show": true,
+            "bathub": false
         },
-        "location": "Bali, Indonesia"
+        "location": "Bali, Indonesia",
+        "address": "Bali, Indonesia",
+        "google_map": "https://maps.google.com"
     },
     {
         "slug": "villa-lodundhu-1266712",
-        "tag": ["featured"],
+        "tags": ["featured"],
         "category": "Villa",
         "title": "Villa Lodundhu",
-        "shortDescription": "Parking Car, Garden, Swimming Pool",
+        "shortDescription": "the spacious  bed room offers  with large sliding glass door a long with small corner desck so you enjoy replayin your emails while on vacation .",
         "description": "a brand new 2 bed room villa minimalist Balinese style nested in the hart of the village of Lodundhu seronded bby newly built villas with a fairly  large acess road for the privet resident only wich assures the security of the area exceptionally standing out with its unique open air  sun set bar wich will defenetly inpress your gest and leave them with a very unique review",
         "imagesUrl": "/assets/images/villa-lodundhu.jpeg",
         "price": 700000000,
@@ -49,16 +73,28 @@
         "villa": {
             "bedroom": 2,
             "bathroom": 3,
-            "square": 140
+            "size": 140,
+            "kitchen": 1,
+            "swimming_pool": true,
+            "view": "rice field",
+            "street": "3 meters",
+            "parking_car": 1,
+            "parking_motor": 2,
+            "garden": true,
+            "storedge": true,
+            "show": true,
+            "bathub": false
         },
-        "location": "Bali, Indonesia"
+        "location": "Bali, Indonesia",
+        "address": "Bali, Indonesia",
+        "google_map": "https://maps.google.com"
     },
     {
         "slug": "villa-lodundhu-1266712",
-        "tag": ["featured"],
+        "tags": ["featured"],
         "category": "Villa",
         "title": "Villa Lodundhu",
-        "shortDescription": "Parking Car, Garden, Swimming Pool",
+        "shortDescription": "the spacious  bed room offers  with large sliding glass door a long with small corner desck so you enjoy replayin your emails while on vacation .",
         "description": "a brand new 2 bed room villa minimalist Balinese style nested in the hart of the village of Lodundhu seronded bby newly built villas with a fairly  large acess road for the privet resident only wich assures the security of the area exceptionally standing out with its unique open air  sun set bar wich will defenetly inpress your gest and leave them with a very unique review",
         "imagesUrl": "/assets/images/villa-lodundhu.jpeg",
         "price": 700000000,
@@ -67,16 +103,28 @@
         "villa": {
             "bedroom": 2,
             "bathroom": 3,
-            "square": 140
+            "size": 140,
+            "kitchen": 1,
+            "swimming_pool": true,
+            "view": "rice field",
+            "street": "3 meters",
+            "parking_car": 1,
+            "parking_motor": 2,
+            "garden": true,
+            "storedge": true,
+            "show": true,
+            "bathub": false
         },
-        "location": "Bali, Indonesia"
+        "location": "Bali, Indonesia",
+        "address": "Bali, Indonesia",
+        "google_map": "https://maps.google.com"
     },
     {
         "slug": "villa-lodundhu-1266712",
-        "tag": ["featured"],
+        "tags": ["featured"],
         "category": "Villa",
         "title": "Villa Lodundhu",
-        "shortDescription": "Parking Car, Garden, Swimming Pool",
+        "shortDescription": "the spacious  bed room offers  with large sliding glass door a long with small corner desck so you enjoy replayin your emails while on vacation .",
         "description": "a brand new 2 bed room villa minimalist Balinese style nested in the hart of the village of Lodundhu seronded bby newly built villas with a fairly  large acess road for the privet resident only wich assures the security of the area exceptionally standing out with its unique open air  sun set bar wich will defenetly inpress your gest and leave them with a very unique review",
         "imagesUrl": "/assets/images/villa-lodundhu.jpeg",
         "price": 700000000,
@@ -85,16 +133,28 @@
         "villa": {
             "bedroom": 2,
             "bathroom": 3,
-            "square": 140
+            "size": 140,
+            "kitchen": 1,
+            "swimming_pool": true,
+            "view": "rice field",
+            "street": "3 meters",
+            "parking_car": 1,
+            "parking_motor": 2,
+            "garden": true,
+            "storedge": true,
+            "show": true,
+            "bathub": false
         },
-        "location": "Bali, Indonesia"
+        "location": "Bali, Indonesia",
+        "address": "Bali, Indonesia",
+        "google_map": "https://maps.google.com"
     },
     {
         "slug": "villa-lodundhu-1266712",
-        "tag": ["featured"],
+        "tags": ["featured"],
         "category": "Villa",
         "title": "Villa Lodundhu",
-        "shortDescription": "Parking Car, Garden, Swimming Pool",
+        "shortDescription": "the spacious  bed room offers  with large sliding glass door a long with small corner desck so you enjoy replayin your emails while on vacation .",
         "description": "a brand new 2 bed room villa minimalist Balinese style nested in the hart of the village of Lodundhu seronded bby newly built villas with a fairly  large acess road for the privet resident only wich assures the security of the area exceptionally standing out with its unique open air  sun set bar wich will defenetly inpress your gest and leave them with a very unique review",
         "imagesUrl": "/assets/images/villa-lodundhu.jpeg",
         "price": 700000000,
@@ -103,8 +163,20 @@
         "villa": {
             "bedroom": 2,
             "bathroom": 3,
-            "square": 140
+            "size": 140,
+            "kitchen": 1,
+            "swimming_pool": true,
+            "view": "rice field",
+            "street": "3 meters",
+            "parking_car": 1,
+            "parking_motor": 2,
+            "garden": true,
+            "storedge": true,
+            "show": true,
+            "bathub": false
         },
-        "location": "Bali, Indonesia"
+        "location": "Bali, Indonesia",
+        "address": "Bali, Indonesia",
+        "google_map": "https://maps.google.com"
     }
 ]

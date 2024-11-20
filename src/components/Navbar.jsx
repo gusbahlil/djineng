@@ -1,9 +1,8 @@
 import React from 'react'
 import {
     Navbar,
-    MobileNav,
+    Collapse,
     Typography,
-    Button,
     IconButton,
 } from "@material-tailwind/react";
 
@@ -99,11 +98,11 @@ const NavbarComponent = () => {
                     )}
                 </IconButton>
             </div>
-            <MobileNav open={openNav}>
+            <Collapse open={openNav}>
                 <div className="container mx-auto">
                     {navList}
                 </div>
-            </MobileNav>
+            </Collapse>
         </Navbar>
     )
 }
