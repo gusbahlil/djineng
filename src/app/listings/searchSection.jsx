@@ -1,19 +1,72 @@
-import React from 'react'
+import React, { useState, useEffect } from 'react';
 
 const SearchSection = () => {
+  const [searchParams, setSearchParams] = useState({
+    keywords: '',
+    category: 'Villa',
+    maxPrice: '',
+    city: 'Ubud',
+    type: 'Buy'
+  });
+
+  // Parse query params and set default state
+  useEffect(() => {
+    const queryParams = new URLSearchParams(window.location.search);
+
+    setSearchParams({
+      keywords: queryParams.get('keywords') || '',
+      category: queryParams.get('category') || 'Villa',
+      maxPrice: queryParams.get('maxPrice') || '',
+      city: queryParams.get('city') || 'Ubud',
+      type: queryParams.get('type') || 'Buy',
+    });
+  }, []);
+
+  const handleInputChange = (e) => {
+    const { name, value } = e.target;
+    setSearchParams(prev => ({
+      ...prev,
+      [name]: value
+    }));
+  };
+
+  const handleSearch = () => {
+    // Create query string from search parameters
+    const queryString = new URLSearchParams(
+      Object.fromEntries(
+        Object.entries(searchParams).filter(([_, v]) => v != null && v !== '')
+      )
+    ).toString();
+
+    // Redirect using window.location
+    window.location.href = `/listings?${queryString}`;
+  };
+
   return (
     <div className='rounded-md bg-white border border-gray-300 p-8'>
-      <div className=''>
+      <div>
         <h1 className='text-primary text-xl font-medium'>Advanced Search</h1>
       </div>
       <div className='mt-8'>
-        <span className='text-primrary'>Looking For</span>
-        <input type='text' id='keywords' name='keywords' placeholder="Keyword (e.g 'office')"
-          className='mt-1 bg-gray-50 block w-full text-sm leading-none py-3 rounded-md border-gray-200 shadow-sm focus:border-gray-100 focus:ring focus:ring-indigo-100 focus:ring-opacity-50' />
+        <span className='text-primary'>Looking For</span>
+        <input 
+          type='text' 
+          id='keywords' 
+          name='keywords' 
+          placeholder="Keyword (e.g 'office')"
+          value={searchParams.keywords}
+          onChange={handleInputChange}
+          className='mt-1 bg-gray-50 block w-full text-sm leading-none py-3 rounded-md border-gray-200 shadow-sm focus:border-gray-100 focus:ring focus:ring-indigo-100 focus:ring-opacity-50' 
+        />
       </div>
       <div className='mt-8'>
-        <span className='text-primrary'>Category</span>
-        <select className='mt-2 bg-gray-50 w-full px-4 text-sm py-4 border-gray-200 rounded-md shadow-sm focus:border-gray-100 focus:ring focus:ring-indigo-100 focus:ring-opacity-50 leading-none'>
+        <span className='text-primary'>Category</span>
+        <select 
+          name='category'
+          value={searchParams.category}
+          onChange={handleInputChange}
+          className='mt-2 bg-gray-50 w-full px-4 text-sm py-4 border-gray-200 rounded-md shadow-sm focus:border-gray-100 focus:ring focus:ring-indigo-100 focus:ring-opacity-50 leading-none'
+        >
           <option>Villa</option>
           <option>Land</option>
           <option>Apartment</option>
@@ -21,31 +74,51 @@ const SearchSection = () => {
         </select>
       </div>
       <div className='mt-8'>
-        <span className='text-primrary'>Your Price IDR</span>
-        <input type='text' id='maxprice' name='maxprice' placeholder="Max Price IDR"
-          className='mt-1 bg-gray-50 block w-full text-sm leading-none py-3 rounded-md border-gray-200 shadow-sm focus:border-gray-100 focus:ring focus:ring-indigo-100 focus:ring-opacity-50' />
+        <span className='text-primary'>Your Price IDR</span>
+        <input 
+          type='text' 
+          id='maxPrice' 
+          name='maxPrice' 
+          placeholder="Max Price IDR"
+          value={searchParams.maxPrice}
+          onChange={handleInputChange}
+          className='mt-1 bg-gray-50 block w-full text-sm leading-none py-3 rounded-md border-gray-200 shadow-sm focus:border-gray-100 focus:ring focus:ring-indigo-100 focus:ring-opacity-50' 
+        />
       </div>
       <div className='mt-8'>
-        <span className='text-primrary'>All Cities</span>
-        <select className='mt-2 bg-gray-50 w-full px-4 text-sm py-4 border-gray-200 rounded-md shadow-sm focus:border-gray-100 focus:ring focus:ring-indigo-100 focus:ring-opacity-50 leading-none'>
+        <span className='text-primary'>All Cities</span>
+        <select 
+          name='city'
+          value={searchParams.city}
+          onChange={handleInputChange}
+          className='mt-2 bg-gray-50 w-full px-4 text-sm py-4 border-gray-200 rounded-md shadow-sm focus:border-gray-100 focus:ring focus:ring-indigo-100 focus:ring-opacity-50 leading-none'
+        >
           <option>Ubud</option>
         </select>
       </div>
       <div className='mt-8'>
-        <span className='text-primrary'>Type</span>
-        <select className='mt-2 bg-gray-50 w-full px-4 text-sm py-4 border-gray-200 rounded-md shadow-sm focus:border-gray-100 focus:ring focus:ring-indigo-100 focus:ring-opacity-50 leading-none'>
-          <option selected>Buy</option>
+        <span className='text-primary'>Type</span>
+        <select 
+          name='type'
+          value={searchParams.type}
+          onChange={handleInputChange}
+          className='mt-2 bg-gray-50 w-full px-4 text-sm py-4 border-gray-200 rounded-md shadow-sm focus:border-gray-100 focus:ring focus:ring-indigo-100 focus:ring-opacity-50 leading-none'
+        >
+          <option>Buy</option>
           <option>For Rent</option>
           <option>Sell</option>
         </select>
       </div>
       <div className='mt-8'>
-        <button className='text-white font-medium bg-fourth rounded-full flex items-center justify-center w-full py-3'>
+        <button 
+          onClick={handleSearch}
+          className='text-white font-medium bg-fourth rounded-full flex items-center justify-center w-full py-3'
+        >
           Search Property
         </button>
       </div>
     </div>
-  )
+  );
 }
 
-export default SearchSection
+export default SearchSection;

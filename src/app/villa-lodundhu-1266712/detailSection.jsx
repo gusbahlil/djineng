@@ -12,7 +12,13 @@ const DetailSection = () => {
                 </div>
                 <div className='my-8 w-full h-[1px] bg-gray-400'></div>
                 <div className=''>
-                    <h1 className='text-2xl font-medium text-primary'>Property Feature</h1>
+                    <h1 className='text-2xl font-medium text-primary'>Property feature</h1>
+                    <p className='mt-4 text-gray-700 text-sm sm:text-base'>
+                        Lorem ipsum dolor sit amet consectetur adipisicing elit. Aliquam ipsum facere voluptatibus aliquid repudiandae dignissimos tempora iste, cum veritatis praesentium sunt eaque quaerat quod assumenda molestias in earum quasi necessitatibus dolor nisi! Delectus dolores tempora pariatur, velit, iusto rerum, alias quasi atque beatae quisquam possimus aspernatur consectetur consequatur?
+                    </p>
+                </div>
+                <div className='my-8'>
+                    <h1 className='text-lg font-medium text-primary'>Property details</h1>
                     <p className='mt-4 text-gray-700 text-sm sm:text-base'>
                         Lorem ipsum dolor sit amet consectetur adipisicing elit. Aliquam ipsum facere voluptatibus aliquid repudiandae dignissimos tempora iste, cum veritatis praesentium sunt eaque quaerat quod assumenda molestias in earum quasi necessitatibus dolor nisi! Delectus dolores tempora pariatur, velit, iusto rerum, alias quasi atque beatae quisquam possimus aspernatur consectetur consequatur?
                     </p>

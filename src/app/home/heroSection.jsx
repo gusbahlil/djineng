@@ -11,6 +11,7 @@ import './styles.css';
 
 // import required modules
 import { Autoplay, Navigation } from 'swiper/modules';
+import PropertySearchForm from './searchForm';
 
 const HeroSection = () => {
   const dataBgHero = [
@@ -67,51 +68,7 @@ const HeroSection = () => {
           <div className='bg-black bg-opacity-10 backdrop-blur-md rounded-md p-2 inline-block'>
             <h1 className='text-gray-200 text-xl sm:text-2xl font-semibold pb-2'>More than Property, We Offer Possibilities</h1>
           </div>
-          <div className='mt-4 grid grid-cols-1 md:grid-cols-3 gap-x-8 gap-y-4 bg-white bg-opacity-15 sm:bg-opacity-25 backdrop-blur-xl rounded-lg p-4 sm:p-8'>
-            <div className=''>
-              <span className='text-gray-200'>Looking For</span>
-              <input type='text' id='keyword' name='keyword' placeholder='Keywords'
-                className='mt-2 w-full px-6 py-2 border-0 border-gray-200 focus:ring-0 leading-none rounded-full text-sm' />
-            </div>
-            <div className=''>
-              <span className='text-gray-200'>Category</span>
-              <select className='mt-2 w-full px-4 text-sm py-[12px] border-0 border-gray-200 focus:ring-0 leading-none rounded-full'>
-                <option>Villa</option>
-                <option>Land</option>
-                <option>Apartment</option>
-                <option>Studio & Offices</option>
-              </select>
-            </div>
-            <div className='sm:hidden flex justify-end'>
-              <span className='text-gray-100'>Advanced Search</span>
-            </div>
-            <div className=''>
-              <span className='text-gray-200'>Your Price IDR</span>
-              <input type='text' id='maxprice' name='maxprice' placeholder='Max Price IDR'
-                className='mt-2 w-full px-6 py-2 border-0 border-gray-200 focus:ring-0 leading-none rounded-full text-sm' />
-            </div>
-            <div className=''>
-              <span className='text-gray-200'>All Cities</span>
-              <select className='mt-2 w-full px-4 text-sm py-[12px] border-0 border-gray-200 focus:ring-0 leading-none rounded-full'>
-                <option>Ubud</option>
-              </select>
-            </div>
-            <div className=''>
-              <span className='text-gray-200'>Type</span>
-              <select className='mt-2 w-full px-4 text-sm py-[12px] border-0 border-gray-200 focus:ring-0 leading-none rounded-full'>
-                <option selected>Buy</option>
-                <option>For Rent</option>
-                <option>Sell</option>
-              </select>
-            </div>
-            <div className='flex items-end justify-end'>
-              <a href='/listings' className='w-full'>
-                <button className='text-white font-medium bg-primrary-green rounded-full flex items-center justify-center w-full py-2'>
-                  Search Property
-                </button>
-              </a>
-            </div>
-          </div>
+          <PropertySearchForm />
         </div>
       </div>
     </section>
