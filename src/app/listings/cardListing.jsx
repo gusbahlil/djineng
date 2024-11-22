@@ -38,7 +38,7 @@ const CardListing = ({ data }) => {
               </div>
             </div>
             <div className='flex items-center justify-start gap-6'>
-              <div className='flex items-center space-x-2'>
+              {/* <div className='flex items-center space-x-2'>
                 <div className='flex items-center justify-center bg-[#ab8b64] rounded-full w-9 h-9'>
                   <svg xmlns="http://www.w3.org/2000/svg" width="22" height="22" viewBox="0 0 48 48"><g fill="none" stroke="white" stroke-linecap="round" stroke-linejoin="round" stroke-width="4"><path d="M8 12a3 3 0 0 1 3-3h26a3 3 0 0 1 3 3v11H8zM6 35v4m36-4v4" /><path fill="white" d="M29 18H19a3 3 0 0 0-3 3v2h16v-2a3 3 0 0 0-3-3" /><path d="M4 26a3 3 0 0 1 3-3h34a3 3 0 0 1 3 3v9H4z" /></g></svg>
                 </div>
@@ -53,7 +53,7 @@ const CardListing = ({ data }) => {
                 <div className='flex items-center justify-center'>
                   <span className='text-white font-bold'>{bathrooms}</span>
                 </div>
-              </div>
+              </div> */}
               <div className='flex items-center space-x-2'>
                 <div className='flex items-center justify-center bg-[#ab8b64] rounded-full w-9 h-9'>
                   <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24"><path fill="none" stroke="white" stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M17 5h2a1 1 0 0 1 1 1v1a1 1 0 0 1-1 1h-1a1 1 0 0 0-1 1v1a1 1 0 0 0 1 1h2M4 12v6m0-4a2 2 0 0 1 2-2h.5A2.5 2.5 0 0 1 9 14.5V18m0-2.5v-1a2.5 2.5 0 1 1 5 0V18" /></svg>

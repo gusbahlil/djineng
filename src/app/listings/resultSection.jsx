@@ -88,15 +88,15 @@ const ResultSection = () => {
 
   return (
     <>
-      <div className="px-3 py-4 bg-white border border-gray-300 rounded-md flex md:flex-col lg:flex-row items-center justify-between">
+      <div className="mx-2 px-3 py-4 bg-white border border-gray-300 rounded-md flex md:flex-col lg:flex-row items-center justify-between" id="result">
         <div className="flex items-center">
-          <span className="text-fourth mr-1 font-medium">{filteredListings.length}</span>
-          <span className="text-primary font-medium">Results Found</span>
+          <span className="text-fourth mr-1 font-medium sm:text-base text-sm">{filteredListings.length}</span>
+          <span className="text-primary font-medium sm:text-base text-sm">Results Found</span>
         </div>
         <div className="flex items-center space-x-1">
-          <span className="text-gray-500 text-sm">Sort by:</span>
+          <span className="text-gray-500 text-xs sm:text-sm">Sort by:</span>
           <select
-            className="mt-2 bg-gray-50 px-3 py-2 text-sm border-gray-200 shadow-sm focus:border-gray-100 focus:ring focus:ring-indigo-100 focus:ring-opacity-50"
+            className="mt-2 bg-gray-50 px-3 py-2 text-xs sm:text-sm border-gray-200 shadow-sm focus:border-gray-100 focus:ring focus:ring-indigo-100 focus:ring-opacity-50"
             onChange={handleSortChange}
             defaultValue={new URLSearchParams(window.location.search).get('sort') || ''}
           >
@@ -130,7 +130,7 @@ const ResultSection = () => {
           </div>
         </div>
       ) : (
-        <div className="grid grid-col-1 xl:grid-cols-2 gap-4">
+        <div className="mt-4 grid grid-col-1 xl:grid-cols-2 gap-0">
           {filteredListings.map((listing) => (
             <CardListing key={listing.slug} data={listing} />
           ))}

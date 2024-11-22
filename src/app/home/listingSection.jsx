@@ -28,18 +28,18 @@ const ListingSection = () => {
     }, []);
     return (
         <section className='relative'>
-            <div className='relative py-12 lg:py-24 max-w-screen-2xl mx-auto px-4'>
-                <div className='flex items-center justify-center'>
+            <div className='relative py-12 lg:py-24 max-w-screen-2xl mx-auto px-0'>
+                <div className='flex items-center justify-center px-4'>
                     <h1 className='text-3xl lg:text-4xl font-bold text-primray text-center tracking-wide'>
                         Land Listings and Villa/Home Listings
                     </h1>
                 </div>
-                <div className='mt-8 flex items-center justify-center'>
+                <div className='mt-8 flex items-center justify-center px-4'>
                     <div className='lg:w-1/2 text-primray text-left sm:text-center sm:text-base text-sm'>
                         Discover your dream property with ease. Our comprehensive listings of land and villas/homes provide all the details you need to make an informed decision.
                     </div>
                 </div>
-                <div className='mt-8 sm:mt-16 text-primary grid grid-cols-1 lg:grid-cols-3 gap-8'>
+                <div className='mt-8 sm:mt-16 text-primary grid grid-cols-1 lg:grid-cols-3 gap-0'>
                     {properties.map((data, i) =>
                         <CardProperty key={i} data={data} />
                     )}

@@ -43,12 +43,12 @@ const SearchSection = () => {
   };
 
   return (
-    <div className='rounded-md bg-white border border-gray-300 p-8'>
+    <div className='rounded-md bg-white border border-gray-300 p-4 sm:p-8 mx-2'>
       <div>
-        <h1 className='text-primary text-xl font-medium'>Advanced Search</h1>
+        <h1 className='text-primary text-lg sm:text-xl font-medium'>Advanced Search</h1>
       </div>
-      <div className='mt-8'>
-        <span className='text-primary'>Looking For</span>
+      <div className='mt-4 sm:mt-8'>
+        <span className='text-primary  sm:text-base text-sm'>Looking For</span>
         <input 
           type='text' 
           id='keywords' 
@@ -59,8 +59,8 @@ const SearchSection = () => {
           className='mt-1 bg-gray-50 block w-full text-sm leading-none py-3 rounded-md border-gray-200 shadow-sm focus:border-gray-100 focus:ring focus:ring-indigo-100 focus:ring-opacity-50' 
         />
       </div>
-      <div className='mt-8'>
-        <span className='text-primary'>Category</span>
+      <div className='mt-4 sm:mt-8'>
+        <span className='text-primary  sm:text-base text-sm'>Category</span>
         <select 
           name='category'
           value={searchParams.category}
@@ -73,8 +73,8 @@ const SearchSection = () => {
           <option>Studio & Offices</option>
         </select>
       </div>
-      <div className='mt-8'>
-        <span className='text-primary'>Your Price IDR</span>
+      <div className='mt-4 sm:mt-8'>
+        <span className='text-primary  sm:text-base text-sm'>Your Price IDR</span>
         <input 
           type='text' 
           id='maxPrice' 
@@ -85,8 +85,8 @@ const SearchSection = () => {
           className='mt-1 bg-gray-50 block w-full text-sm leading-none py-3 rounded-md border-gray-200 shadow-sm focus:border-gray-100 focus:ring focus:ring-indigo-100 focus:ring-opacity-50' 
         />
       </div>
-      <div className='mt-8'>
-        <span className='text-primary'>All Cities</span>
+      <div className='mt-4 sm:mt-8'>
+        <span className='text-primary  sm:text-base text-sm'>All Cities</span>
         <select 
           name='city'
           value={searchParams.city}
@@ -96,8 +96,8 @@ const SearchSection = () => {
           <option>Ubud</option>
         </select>
       </div>
-      <div className='mt-8'>
-        <span className='text-primary'>Type</span>
+      <div className='mt-4 sm:mt-8'>
+        <span className='text-primary  sm:text-base text-sm'>Type</span>
         <select 
           name='type'
           value={searchParams.type}
@@ -109,7 +109,7 @@ const SearchSection = () => {
           <option>Sell</option>
         </select>
       </div>
-      <div className='mt-8'>
+      <div className='mt-4 sm:mt-8'>
         <button 
           onClick={handleSearch}
           className='text-white font-medium bg-fourth rounded-full flex items-center justify-center w-full py-3'
