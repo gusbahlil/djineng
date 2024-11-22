@@ -79,7 +79,7 @@ const ResultSection = () => {
     // Update the URL query
     const params = new URLSearchParams(window.location.search);
     params.set('sort', sortValue);
-    window.location.href = `${window.location.pathname}#result?${params.toString()}`;
+    window.location.href = `${window.location.pathname}?${params.toString()}`;
   };
 
   if (isLoading) {
