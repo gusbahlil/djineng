@@ -22,7 +22,7 @@ const HeroSection = () => {
     ]
     return (
         <section className='relative'>
-            <div className='relative pt-4 sm:pt-8 md:pt-12 lg:pt-16 mx-auto max-w-screen-2xl px-4'>
+            <div className='relative pt-0 sm:pt-8 md:pt-12 lg:pt-16 mx-auto max-w-screen-2xl px-4'>
                 <div className='flex lg:flex-col flex-col-reverse'>
                     <div className='flex lg:mt-0 mt-2 lg:flex-row flex-col items-start justify-between'>
                         <div className=''>
@@ -43,7 +43,7 @@ const HeroSection = () => {
                             </div>
                         </div>
                     </div>
-                    <div className='mt-8'>
+                    <div className='mt-4 sm:mt-8'>
                         <div className='w-full h-full mb-4'>
                             <img src='/assets/images/lodundhu/image5.jpeg' alt='Villa Lodundhu' className='object-cover w-full h-full rounded-md overflow-hidden' />
                         </div>

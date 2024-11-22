@@ -79,7 +79,7 @@ const ResultSection = () => {
     // Update the URL query
     const params = new URLSearchParams(window.location.search);
     params.set('sort', sortValue);
-    window.location.href = `${window.location.pathname}?${params.toString()}`;
+    window.location.href = `${window.location.pathname}#result?${params.toString()}`;
   };
 
   if (isLoading) {
@@ -88,7 +88,7 @@ const ResultSection = () => {
 
   return (
     <>
-      <div className="mx-2 px-3 py-4 bg-white border border-gray-300 rounded-md flex md:flex-col lg:flex-row items-center justify-between" id="result">
+      <div className="mx-2 px-3 py-4 bg-white border border-gray-300 rounded-md flex md:flex-col lg:flex-row items-center justify-between">
         <div className="flex items-center">
           <span className="text-fourth mr-1 font-medium sm:text-base text-sm">{filteredListings.length}</span>
           <span className="text-primary font-medium sm:text-base text-sm">Results Found</span>

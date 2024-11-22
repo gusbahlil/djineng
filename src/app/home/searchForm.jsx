@@ -26,7 +26,7 @@ const PropertySearchForm = () => {
     ).toString();
 
     // Navigate to listings with query parameters
-    window.location.href = `/listings?${queryString}`;
+    window.location.href = `/listings#result?${queryString}`;
   };
 
   return (

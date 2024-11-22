@@ -9,7 +9,7 @@ const ListingsIndex = () => {
         <div className='col-span-1'>
           <SearchSection />
         </div>
-        <div className='lg:col-span-2'>
+        <div className='lg:col-span-2' id="result">
           <ResultSection />
         </div>
       </section>
